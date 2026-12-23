@@ -1,32 +1,32 @@
-# React + TypeScript + Vite
+# Math Diagnostic
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A web-based prototype for mathematics knowledge assessment and personalized NMT preparation.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Diagnostic test with 20 questions across five mathematical topics.
+- Automatic scoring and identification of knowledge gaps.
+- Personalized learning plans and course recommendations.
+- Explanations of incorrect answers.
+- Teacher dashboard with assessment statistics and course click tracking.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React, TypeScript, Vite, CSS, Lucide React, LocalStorage.
 
-## Expanding the Oxlint configuration
+## Run Locally
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Limitations
+
+This is an independent demonstration prototype. Data is stored locally in the browser. There is no backend, authentication, payment tracking, or direct integration with educational platforms.
+
+The assessment is not an official NMT examination.
+
+## Author
+
+Yehor Nechai
